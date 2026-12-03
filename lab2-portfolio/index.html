@@ -1,0 +1,134 @@
+<!--
+  Section Name : Lab 2 - CSS Core
+  Project Name : Personal Portfolio Website (Lab 1 page + external CSS)
+  Page Name    : index.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nitin sharma | Personal Portfolio</title>
+  <!-- External stylesheet: all styling lives in style.css -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- Accessibility: lets keyboard users jump past the navigation -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ===== Header + Navigation ===== -->
+  <header id="site-header">
+    <h1 class="logo">Nitin sharma</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ===== Hero ===== -->
+    <section id="hero" class="hero">
+      <h2>Welcome to my portfolio</h2>
+      <p>Hi, I'm Nitin sharma, a B.Tech AIML student learning web development.
+         Here you can find a little about me, my skills and the projects I have built.</p>
+      <p><a href="#projects" class="btn btn-light">View my projects</a></p>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <div class="profile-wrap">
+        <img src="images/profile.svg" alt="Profile photo of Nitin sharma" class="profile-img" width="200" height="200">
+        <span class="badge">Open to learn</span>
+      </div>
+      <p>I am a B.Tech AIML student who enjoys building things for the web.
+         I am learning HTML, CSS and JavaScript, and I like writing clean, well-structured code.
+         Outside of coding I enjoy exploring AI and machine learning.</p>
+      <p><a href="#contact" class="btn">Hire Me</a></p>
+    </section>
+
+    <hr>
+
+    <!-- ===== Skills (table) ===== -->
+    <section id="skills" class="section">
+      <h2>Technical Skills</h2>
+      <table>
+        <caption>Tools and technologies I work with</caption>
+        <thead>
+          <tr>
+            <th scope="col">Skill</th>
+            <th scope="col">Category</th>
+            <th scope="col">Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>HTML5</td><td>Markup</td><td>Intermediate</td></tr>
+          <tr><td>CSS3</td><td>Styling</td><td>Beginner</td></tr>
+          <tr><td>JavaScript</td><td>Programming</td><td>Beginner</td></tr>
+          <tr><td>Python</td><td>Programming</td><td>Intermediate</td></tr>
+          <tr><td>Git &amp; GitHub</td><td>Tools</td><td>Beginner</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <article class="project">
+        <h3>Food Delivery Demo Website</h3>
+        <p>A demo food ordering website built with semantic HTML.</p>
+      </article>
+      <article class="project">
+        <h3>Personal Portfolio</h3>
+        <p>This one-page portfolio with About, Skills, Projects and Contact sections.</p>
+      </article>
+      <article class="project">
+        <h3>Console Quiz Game</h3>
+        <p>A JavaScript quiz that runs in the browser console.</p>
+      </article>
+    </section>
+
+    <hr>
+
+    <!-- ===== Contact (form) ===== -->
+    <section id="contact" class="section">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required minlength="3">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here" required minlength="10"></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>&copy; 2026 Nitin sharma. All rights reserved.</p>
+    <p>
+      <a href="#top">Back to top</a> |
+      <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+    </p>
+  </footer>
+
+  <!-- Fixed Back-to-Top button -->
+  <a href="#top" id="back-to-top" aria-label="Back to top">&uarr;</a>
+
+</body>
+</html>
